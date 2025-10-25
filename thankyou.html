@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thank You - Mes Medical</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo"></div>
+        <h1>Mes Medical</h1>
+        Today is: <span id="date"></span>
+    </div>
+
+    <div style="text-align: center; padding: 50px;">
+        <h2>Thank you for your submission.</h2>
+        <p>Your patient registration has been received.</p>
+    </div>
+
+    <div class="footer">
+        Mes Medical - 123 Main St, Houston, TX 77001
+        <br>
+        <button onclick="alert('Contact: (713) 555-DOCS')">Contact Us</button>
+    </div>
+
+    <script>
+        document.getElementById('date').innerHTML = new Date().toDateString();
+    </script>
+
+</body>
+</html>
